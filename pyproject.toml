@@ -1,0 +1,9 @@
+[project]
+name = "rag-labs-3-4"
+version = "1.0.0"
+description = "Единый учебный проект LangGraph RAG и экономика LLM"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

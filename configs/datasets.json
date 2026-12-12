@@ -1,0 +1,29 @@
+{
+  "lab3_full": {
+    "label": "ЛР 3 · полные источники",
+    "slide": "Тема 3, слайд 12",
+    "datasets": {
+      "habr": "https://drive.google.com/file/d/1tfSTU6yFvYBCj7FSTYtoiiRK0tfw5u2r/view",
+      "science": "https://drive.google.com/file/d/1itrEBAOzm2s8to5DikfSC0Y66a57xNns/view",
+      "news": "https://github.com/yutkin/Lenta.Ru-News-Dataset/releases/download/v1.1/lenta-ru-news.csv.bz2"
+    }
+  },
+  "lab3_light": {
+    "label": "ЛР 3 Light · по 10 000 текстов",
+    "slide": "Тема 3, слайд 13",
+    "datasets": {
+      "habr": "https://drive.google.com/file/d/1vYLYbjAW77nK9RZqytlFipJP80YX6YuA/view",
+      "science": "https://drive.google.com/file/d/1itrEBAOzm2s8to5DikfSC0Y66a57xNns/view",
+      "news": "https://drive.google.com/file/d/11MXoC_BYQzch0J4S1VCz8aEuth9NAv44/view"
+    }
+  },
+  "lab4_light": {
+    "label": "ЛР 4 Light · по 10 000 текстов",
+    "slide": "Тема 4, слайд 8",
+    "datasets": {
+      "habr": "https://drive.google.com/file/d/1vYLYbjAW77nK9RZqytlFipJP80YX6YuA/view",
+      "science": "https://drive.google.com/file/d/1itrEBAOzm2s8to5DikfSC0Y66a57xNns/view",
+      "news": "https://drive.google.com/file/d/11MXoC_BYQzch0J4S1VCz8aEuth9NAv44/view"
+    }
+  }
+}
